@@ -6,12 +6,6 @@
       "first_seen": "2026-05-22",
       "str": "16-11N-11W"
     },
-    "Min002": {
-      "county": "Caddo",
-      "deal_slug": "opitz",
-      "first_seen": "2026-05-22",
-      "str": "25-11N-11W"
-    },
     "Min003": {
       "county": "Custer",
       "deal_slug": "rivers",
@@ -77,18 +71,6 @@
       "deal_slug": "muirhead-et-al",
       "first_seen": "2026-05-22",
       "str": "08-12N-23W"
-    },
-    "Min014": {
-      "county": "Roger Mills",
-      "deal_slug": "berlin",
-      "first_seen": "2026-05-22",
-      "str": "11-12N-23W"
-    },
-    "Min015": {
-      "county": "Roger Mills",
-      "deal_slug": "rogers-et-al",
-      "first_seen": "2026-05-22",
-      "str": "13-12N-23W"
     },
     "Min016": {
       "county": "Roger Mills",
@@ -209,63 +191,39 @@
       "deal_slug": "weston-pass",
       "first_seen": "2026-05-22",
       "str": "33-11N-17W"
+    },
+    "Min036": {
+      "county": "Custer",
+      "deal_slug": "bg",
+      "first_seen": "2026-12-08",
+      "str": "15-14N-20W"
+    },
+    "Min037": {
+      "county": "Custer",
+      "deal_slug": "bg",
+      "first_seen": "2026-12-08",
+      "str": "16-12N-16W"
+    },
+    "Min038": {
+      "county": "Custer",
+      "deal_slug": "bg",
+      "first_seen": "2026-12-08",
+      "str": "21-12N-16W"
+    },
+    "Min039": {
+      "county": "Custer",
+      "deal_slug": "gbk-a",
+      "first_seen": "2026-12-08",
+      "str": "33-12N-15W"
+    },
+    "Min040": {
+      "county": "Custer",
+      "deal_slug": "gbk-b",
+      "first_seen": "2026-12-08",
+      "str": "33-12N-15W"
     }
   },
   "orri": {
-    "OR001": {
-      "county": "Custer",
-      "first_seen": "2026-05-22",
-      "row_hash": "8f8afe69",
-      "str": "14-15N-20W"
-    },
-    "OR002": {
-      "county": "Custer",
-      "first_seen": "2026-05-22",
-      "row_hash": "7ac5bb5f",
-      "str": "17-14N-19W"
-    },
-    "OR003": {
-      "county": "Custer",
-      "first_seen": "2026-05-22",
-      "row_hash": "62c30616",
-      "str": "19-14N-19W"
-    },
-    "OR004": {
-      "county": "Custer",
-      "first_seen": "2026-05-22",
-      "row_hash": "c20f0030",
-      "str": "25-15N-20W"
-    },
-    "OR005": {
-      "county": "Custer",
-      "first_seen": "2026-05-22",
-      "row_hash": "48adf6cd",
-      "str": "26-14N-20W"
-    },
-    "OR006": {
-      "county": "Custer",
-      "first_seen": "2026-05-22",
-      "row_hash": "eac86cec",
-      "str": "26-15N-20W"
-    },
-    "OR007": {
-      "county": "Custer",
-      "first_seen": "2026-05-22",
-      "row_hash": "da9e574d",
-      "str": "28-14N-20W"
-    },
-    "OR008": {
-      "county": "Custer",
-      "first_seen": "2026-05-22",
-      "row_hash": "b98cbffe",
-      "str": "30-14N-19W"
-    },
-    "OR009": {
-      "county": "Custer",
-      "first_seen": "2026-05-22",
-      "row_hash": "a48ff3bb",
-      "str": "30-14N-20W"
-    },
     "OR010": {
       "county": "Roger Mills",
       "first_seen": "2026-05-22",
@@ -355,12 +313,6 @@
       "first_seen": "2026-05-22",
       "row_hash": "e3063c33",
       "str": "12-12N-23W"
-    },
-    "OR025": {
-      "county": "Roger Mills",
-      "first_seen": "2026-05-22",
-      "row_hash": "9b2d5067",
-      "str": "14-13N-23W"
     },
     "OR026": {
       "county": "Roger Mills",
@@ -633,5 +585,110 @@
       "str": "17-12N-23W"
     }
   },
-  "retired": []
+  "retired": [
+    {
+      "county": "Caddo",
+      "deal_slug": "opitz",
+      "first_seen": "2026-05-22",
+      "retired_on": "2026-12-08",
+      "str": "25-11N-11W",
+      "tract_id": "Min002"
+    },
+    {
+      "county": "Roger Mills",
+      "deal_slug": "berlin",
+      "first_seen": "2026-05-22",
+      "retired_on": "2026-12-08",
+      "str": "11-12N-23W",
+      "tract_id": "Min014"
+    },
+    {
+      "county": "Roger Mills",
+      "deal_slug": "rogers-et-al",
+      "first_seen": "2026-05-22",
+      "retired_on": "2026-12-08",
+      "str": "13-12N-23W",
+      "tract_id": "Min015"
+    },
+    {
+      "county": "Custer",
+      "first_seen": "2026-05-22",
+      "retired_on": "2026-12-08",
+      "row_hash": "8f8afe69",
+      "str": "14-15N-20W",
+      "tract_id": "OR001"
+    },
+    {
+      "county": "Custer",
+      "first_seen": "2026-05-22",
+      "retired_on": "2026-12-08",
+      "row_hash": "7ac5bb5f",
+      "str": "17-14N-19W",
+      "tract_id": "OR002"
+    },
+    {
+      "county": "Custer",
+      "first_seen": "2026-05-22",
+      "retired_on": "2026-12-08",
+      "row_hash": "62c30616",
+      "str": "19-14N-19W",
+      "tract_id": "OR003"
+    },
+    {
+      "county": "Custer",
+      "first_seen": "2026-05-22",
+      "retired_on": "2026-12-08",
+      "row_hash": "c20f0030",
+      "str": "25-15N-20W",
+      "tract_id": "OR004"
+    },
+    {
+      "county": "Custer",
+      "first_seen": "2026-05-22",
+      "retired_on": "2026-12-08",
+      "row_hash": "48adf6cd",
+      "str": "26-14N-20W",
+      "tract_id": "OR005"
+    },
+    {
+      "county": "Custer",
+      "first_seen": "2026-05-22",
+      "retired_on": "2026-12-08",
+      "row_hash": "eac86cec",
+      "str": "26-15N-20W",
+      "tract_id": "OR006"
+    },
+    {
+      "county": "Custer",
+      "first_seen": "2026-05-22",
+      "retired_on": "2026-12-08",
+      "row_hash": "da9e574d",
+      "str": "28-14N-20W",
+      "tract_id": "OR007"
+    },
+    {
+      "county": "Custer",
+      "first_seen": "2026-05-22",
+      "retired_on": "2026-12-08",
+      "row_hash": "b98cbffe",
+      "str": "30-14N-19W",
+      "tract_id": "OR008"
+    },
+    {
+      "county": "Custer",
+      "first_seen": "2026-05-22",
+      "retired_on": "2026-12-08",
+      "row_hash": "a48ff3bb",
+      "str": "30-14N-20W",
+      "tract_id": "OR009"
+    },
+    {
+      "county": "Roger Mills",
+      "first_seen": "2026-05-22",
+      "retired_on": "2026-12-08",
+      "row_hash": "9b2d5067",
+      "str": "14-13N-23W",
+      "tract_id": "OR025"
+    }
+  ]
 }

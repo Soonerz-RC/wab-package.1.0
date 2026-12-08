@@ -30655,15 +30655,13 @@
     },
     {
       "action_id": "space-2026000608-spacing_order-r197",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "BCE MACH LLC",
       "cause_number": "2026000608",
       "county": "Caddo",
       "effective_date": "2026-05-07",
       "filing_date": "2026-02-13",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -30744,15 +30742,13 @@
     },
     {
       "action_id": "space-2026000606-spacing_order-r200",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "BCE MACH LLC",
       "cause_number": "2026000606",
       "county": "Caddo",
       "effective_date": "2026-05-07",
       "filing_date": "2026-02-13",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -30775,15 +30771,13 @@
     },
     {
       "action_id": "space-2026000605-spacing_order-r351",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "BCE MACH LLC",
       "cause_number": "2026000605",
       "county": "Caddo",
       "effective_date": "2026-04-18",
       "filing_date": "2026-02-13",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -30835,15 +30829,13 @@
     },
     {
       "action_id": "pool-2026000616-pooling_application-r293",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DUNCAN OIL PROPERTIES INC; WALTER DUNCAN OIL LLC",
       "cause_number": "2026000616",
       "county": "Caddo",
       "effective_date": null,
       "filing_date": "2026-02-13",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -30923,15 +30915,13 @@
     },
     {
       "action_id": "le-2026000609-r199",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "BCE MACH LLC",
       "cause_number": "2026000609",
       "county": "Caddo",
       "effective_date": "2026-05-07",
       "filing_date": "2026-02-13",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -31012,15 +31002,13 @@
     },
     {
       "action_id": "le-2026000607-r202",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "BCE MACH LLC",
       "cause_number": "2026000607",
       "county": "Caddo",
       "effective_date": "2026-05-07",
       "filing_date": "2026-02-13",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -31705,15 +31693,13 @@
     },
     {
       "action_id": "pool-2026000559-pooling_application-r314",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "THUNDERBIRD NATURAL RESOURCES LLC",
       "cause_number": "2026000559",
       "county": "Caddo",
       "effective_date": null,
       "filing_date": "2026-02-09",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -33057,15 +33043,13 @@
     },
     {
       "action_id": "space-2026000443-spacing_application-r1196",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "THUNDERBIRD NATURAL RESOURCES LLC",
       "cause_number": "2026000443",
       "county": "Caddo",
       "effective_date": null,
       "filing_date": "2026-02-03",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -33233,15 +33217,13 @@
     },
     {
       "action_id": "le-2026000447-r1225",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "THUNDERBIRD NATURAL RESOURCES LLC",
       "cause_number": "2026000447",
       "county": "Caddo",
       "effective_date": null,
       "filing_date": "2026-02-03",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -33293,15 +33275,13 @@
     },
     {
       "action_id": "le-2026000446-r1227",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "THUNDERBIRD NATURAL RESOURCES LLC",
       "cause_number": "2026000446",
       "county": "Caddo",
       "effective_date": null,
       "filing_date": "2026-02-03",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -35462,15 +35442,13 @@
     },
     {
       "action_id": "space-2026000182-spacing_order-r929",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "MEWBOURNE OIL COMPANY",
       "cause_number": "2026000182",
       "county": "Custer",
       "effective_date": "2026-03-05",
       "filing_date": "2026-01-20",
-      "matched_tract_ids": [
-        "OR004"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -35634,15 +35612,13 @@
     },
     {
       "action_id": "pool-2026000186-pooling_order-r162",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "MEWBOURNE OIL COMPANY",
       "cause_number": "2026000186",
       "county": "Custer",
       "effective_date": "2026-04-21",
       "filing_date": "2026-01-20",
-      "matched_tract_ids": [
-        "OR004"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -35780,15 +35756,13 @@
     },
     {
       "action_id": "le-2026000183-r938",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "MEWBOURNE OIL COMPANY",
       "cause_number": "2026000183",
       "county": "Custer",
       "effective_date": "2026-03-05",
       "filing_date": "2026-01-20",
-      "matched_tract_ids": [
-        "OR004"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -50517,15 +50491,13 @@
     },
     {
       "action_id": "pool-2025003745-pooling_order-r274",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "THUNDERBIRD NATURAL RESOURCES LLC",
       "cause_number": "2025003745",
       "county": "Caddo",
       "effective_date": "2026-02-26",
       "filing_date": "2025-11-20",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -52457,15 +52429,13 @@
     },
     {
       "action_id": "space-2025003622-spacing_order-r1046",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "THUNDERBIRD NATURAL RESOURCES LLC",
       "cause_number": "2025003622",
       "county": "Caddo",
       "effective_date": "2026-02-26",
       "filing_date": "2025-11-12",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -52633,15 +52603,13 @@
     },
     {
       "action_id": "le-2025003624-r1044",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "THUNDERBIRD NATURAL RESOURCES LLC",
       "cause_number": "2025003624",
       "county": "Caddo",
       "effective_date": "2026-02-26",
       "filing_date": "2025-11-12",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -53848,15 +53816,13 @@
     },
     {
       "action_id": "space-2025003513-spacing_order-r1366",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "MEWBOURNE OIL COMPANY",
       "cause_number": "2025003513",
       "county": "Custer",
       "effective_date": "2026-01-03",
       "filing_date": "2025-11-05",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -54510,15 +54476,13 @@
     },
     {
       "action_id": "le-2025003514-r1415",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "MEWBOURNE OIL COMPANY",
       "cause_number": "2025003514",
       "county": "Custer",
       "effective_date": "2026-01-03",
       "filing_date": "2025-11-05",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -59061,15 +59025,13 @@
     },
     {
       "action_id": "space-2025003210-spacing_application-r1863",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DUNCAN OIL PROPERTIES INC; WALTER DUNCAN OIL LLC",
       "cause_number": "2025003210",
       "county": "Caddo",
       "effective_date": null,
       "filing_date": "2025-10-14",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -59177,15 +59139,13 @@
     },
     {
       "action_id": "le-2025003211-r1915",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DUNCAN OIL PROPERTIES INC; WALTER DUNCAN OIL LLC",
       "cause_number": "2025003211",
       "county": "Caddo",
       "effective_date": null,
       "filing_date": "2025-10-14",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -89318,15 +89278,13 @@
     },
     {
       "action_id": "space-2025001581-spacing_order-r2210",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "CRAWLEY PETROLEUM CORPORATION",
       "cause_number": "2025001581",
       "county": "Roger Mills",
       "effective_date": "2025-08-01",
       "filing_date": "2025-05-13",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -89493,15 +89451,13 @@
     },
     {
       "action_id": "pool-2025001583-pooling_order-r655",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "CRAWLEY PETROLEUM CORPORATION",
       "cause_number": "2025001583",
       "county": "Roger Mills",
       "effective_date": "2025-08-19",
       "filing_date": "2025-05-13",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -89776,15 +89732,13 @@
     },
     {
       "action_id": "le-2025001582-r2208",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "CRAWLEY PETROLEUM CORPORATION",
       "cause_number": "2025001582",
       "county": "Roger Mills",
       "effective_date": "2025-08-22",
       "filing_date": "2025-05-13",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -108971,13 +108925,15 @@
     },
     {
       "action_id": "space-2025000631-spacing_application-r2958",
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2025000631",
       "county": "Custer",
       "effective_date": null,
       "filing_date": "2025-02-18",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min036"
+      ],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -109379,13 +109335,15 @@
     },
     {
       "action_id": "le-2025000632-r3275",
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2025000632",
       "county": "Custer",
       "effective_date": null,
       "filing_date": "2025-02-18",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min036"
+      ],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -111669,15 +111627,13 @@
     },
     {
       "action_id": "space-2025000554-spacing_application-r2967",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2025000554",
       "county": "Custer",
       "effective_date": null,
       "filing_date": "2025-02-12",
-      "matched_tract_ids": [
-        "OR007"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -112359,15 +112315,13 @@
     },
     {
       "action_id": "le-2025000555-r3291",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2025000555",
       "county": "Custer",
       "effective_date": null,
       "filing_date": "2025-02-12",
-      "matched_tract_ids": [
-        "OR007"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -124190,15 +124144,13 @@
     },
     {
       "action_id": "le-2024003797-r2178",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024003797",
       "county": "Custer",
       "effective_date": "2025-08-29",
       "filing_date": "2024-12-11",
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -124424,15 +124376,13 @@
     },
     {
       "action_id": "space-2024003796-spacing_order-r2074",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024003796",
       "county": "Custer",
       "effective_date": "2025-08-29",
       "filing_date": "2024-12-10",
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -124484,15 +124434,13 @@
     },
     {
       "action_id": "space-2024003794-spacing_order-r2076",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024003794",
       "county": "Custer",
       "effective_date": "2025-08-29",
       "filing_date": "2024-12-10",
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -124544,15 +124492,13 @@
     },
     {
       "action_id": "space-2024003792-spacing_order-r2080",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024003792",
       "county": "Custer",
       "effective_date": "2025-08-28",
       "filing_date": "2024-12-10",
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -124972,15 +124918,13 @@
     },
     {
       "action_id": "le-2024003795-r2180",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024003795",
       "county": "Custer",
       "effective_date": "2025-08-29",
       "filing_date": "2024-12-10",
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -125032,15 +124976,13 @@
     },
     {
       "action_id": "le-2024003793-r2184",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024003793",
       "county": "Custer",
       "effective_date": "2025-08-28",
       "filing_date": "2024-12-10",
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -130332,15 +130274,13 @@
     },
     {
       "action_id": "pool-2024003434-pooling_order-r955",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024003434",
       "county": "Custer",
       "effective_date": "2025-01-29",
       "filing_date": "2024-11-05",
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -139917,15 +139857,13 @@
     },
     {
       "action_id": "space-2024002965-spacing_order-r3134",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "MEWBOURNE OIL COMPANY",
       "cause_number": "2024002965",
       "county": "Custer",
       "effective_date": "2025-01-03",
       "filing_date": "2024-10-02",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -139977,15 +139915,13 @@
     },
     {
       "action_id": "space-2024002965-spacing_order-r1505",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "MEWBOURNE OIL COMPANY",
       "cause_number": "2024002965",
       "county": "Custer",
       "effective_date": "2025-12-11",
       "filing_date": "2024-10-02",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -140008,15 +139944,13 @@
     },
     {
       "action_id": "pool-2024002969-pooling_order-r968",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "MEWBOURNE OIL COMPANY",
       "cause_number": "2024002969",
       "county": "Custer",
       "effective_date": "2025-01-17",
       "filing_date": "2024-10-02",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -140524,15 +140458,13 @@
     },
     {
       "action_id": "le-2024002966-r2788",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "MEWBOURNE OIL COMPANY",
       "cause_number": "2024002966",
       "county": "Custer",
       "effective_date": "2025-05-15",
       "filing_date": "2024-10-02",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -157417,15 +157349,13 @@
     },
     {
       "action_id": "space-2024001918-spacing_application-r3618",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024001918",
       "county": "Custer",
       "effective_date": null,
       "filing_date": "2024-06-28",
-      "matched_tract_ids": [
-        "OR009"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -157709,15 +157639,13 @@
     },
     {
       "action_id": "le-2024001919-r4124",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024001919",
       "county": "Custer",
       "effective_date": null,
       "filing_date": "2024-06-28",
-      "matched_tract_ids": [
-        "OR009"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -157798,15 +157726,13 @@
     },
     {
       "action_id": "space-2024001905-spacing_order-r3493",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024001905",
       "county": "Custer",
       "effective_date": "2024-08-17",
       "filing_date": "2024-06-27",
-      "matched_tract_ids": [
-        "OR006"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -157858,15 +157784,13 @@
     },
     {
       "action_id": "le-2024001906-r3965",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024001906",
       "county": "Custer",
       "effective_date": "2024-08-17",
       "filing_date": "2024-06-27",
-      "matched_tract_ids": [
-        "OR006"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -157918,15 +157842,13 @@
     },
     {
       "action_id": "le-2024001906-r2302",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024001906",
       "county": "Custer",
       "effective_date": "2025-08-05",
       "filing_date": "2024-06-27",
-      "matched_tract_ids": [
-        "OR006"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -174543,15 +174465,13 @@
     },
     {
       "action_id": "pool-2024000718-pooling_order-r1206",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024000718",
       "county": "Custer",
       "effective_date": "2024-04-23",
       "filing_date": "2024-03-21",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -174573,15 +174493,13 @@
     },
     {
       "action_id": "pool-2024000718-pooling_order-r1139",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024000718",
       "county": "Custer",
       "effective_date": "2024-08-09",
       "filing_date": "2024-03-21",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -180543,15 +180461,13 @@
     },
     {
       "action_id": "space-2024000506-spacing_application-r3881",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024000506",
       "county": "Custer",
       "effective_date": null,
       "filing_date": "2024-02-27",
-      "matched_tract_ids": [
-        "OR008"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -181125,15 +181041,13 @@
     },
     {
       "action_id": "le-2024000507-r4436",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024000507",
       "county": "Custer",
       "effective_date": null,
       "filing_date": "2024-02-27",
-      "matched_tract_ids": [
-        "OR008"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -181787,15 +181701,13 @@
     },
     {
       "action_id": "pool-2024000390-pooling_order-r889",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "MEWBOURNE OIL COMPANY",
       "cause_number": "2024000390",
       "county": "Custer",
       "effective_date": "2025-03-26",
       "filing_date": "2024-02-16",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -181845,15 +181757,13 @@
     },
     {
       "action_id": "pool-2024000390-pooling_order-r1207",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "MEWBOURNE OIL COMPANY",
       "cause_number": "2024000390",
       "county": "Custer",
       "effective_date": "2024-04-23",
       "filing_date": "2024-02-16",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -183573,15 +183483,13 @@
     },
     {
       "action_id": "space-2024000190-spacing_order-r3756",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024000190",
       "county": "Custer",
       "effective_date": "2024-04-23",
       "filing_date": "2024-01-29",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -183633,15 +183541,13 @@
     },
     {
       "action_id": "space-2024000190-spacing_order-r3530",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024000190",
       "county": "Custer",
       "effective_date": "2024-08-08",
       "filing_date": "2024-01-29",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -183867,15 +183773,13 @@
     },
     {
       "action_id": "le-2024000191-r4293",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024000191",
       "county": "Custer",
       "effective_date": "2024-04-23",
       "filing_date": "2024-01-29",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -183927,15 +183831,13 @@
     },
     {
       "action_id": "le-2024000191-r3998",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2024000191",
       "county": "Custer",
       "effective_date": "2024-08-08",
       "filing_date": "2024-01-29",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -184476,15 +184378,13 @@
     },
     {
       "action_id": "space-2024000137-spacing_order-r3757",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "MEWBOURNE OIL COMPANY",
       "cause_number": "2024000137",
       "county": "Custer",
       "effective_date": "2024-04-23",
       "filing_date": "2024-01-18",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -184536,15 +184436,13 @@
     },
     {
       "action_id": "space-2024000137-spacing_order-r3466",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "MEWBOURNE OIL COMPANY",
       "cause_number": "2024000137",
       "county": "Custer",
       "effective_date": "2024-08-31",
       "filing_date": "2024-01-18",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -184596,15 +184494,13 @@
     },
     {
       "action_id": "space-2024000137-spacing_order-r2845",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "MEWBOURNE OIL COMPANY",
       "cause_number": "2024000137",
       "county": "Custer",
       "effective_date": "2025-03-26",
       "filing_date": "2024-01-18",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -184914,15 +184810,13 @@
     },
     {
       "action_id": "le-2024000139-r4294",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "MEWBOURNE OIL COMPANY",
       "cause_number": "2024000139",
       "county": "Custer",
       "effective_date": "2024-04-23",
       "filing_date": "2024-01-18",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -184974,15 +184868,13 @@
     },
     {
       "action_id": "le-2024000139-r3917",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "MEWBOURNE OIL COMPANY",
       "cause_number": "2024000139",
       "county": "Custer",
       "effective_date": "2024-09-04",
       "filing_date": "2024-01-18",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -185034,15 +184926,13 @@
     },
     {
       "action_id": "le-2024000139-r3121",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "MEWBOURNE OIL COMPANY",
       "cause_number": "2024000139",
       "county": "Custer",
       "effective_date": "2025-03-26",
       "filing_date": "2024-01-18",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -196213,15 +196103,13 @@
     },
     {
       "action_id": "space-2023002840-spacing_order-r4081",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2023002840",
       "county": "Custer",
       "effective_date": "2023-12-15",
       "filing_date": "2023-10-24",
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -196273,15 +196161,13 @@
     },
     {
       "action_id": "space-2023002840-spacing_order-r3539",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2023002840",
       "county": "Custer",
       "effective_date": "2024-08-06",
       "filing_date": "2023-10-24",
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -196333,15 +196219,13 @@
     },
     {
       "action_id": "le-2023002841-r4683",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2023002841",
       "county": "Custer",
       "effective_date": "2023-12-15",
       "filing_date": "2023-10-24",
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -196393,15 +196277,13 @@
     },
     {
       "action_id": "le-2023002841-r4005",
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "applicant": "DEVON ENERGY PRODUCTION COMPANY LP",
       "cause_number": "2023002841",
       "county": "Custer",
       "effective_date": "2024-08-06",
       "filing_date": "2023-10-24",
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": null,
       "oseberg_url_requires_login": true,
       "raw": {
@@ -265623,6 +265505,6 @@
       "type": "LOCATION_EXCEPTION"
     }
   ],
-  "generated_at": "2026-05-23T15:41:23Z",
+  "generated_at": "2026-12-08T13:41:08Z",
   "source": "oseberg-2026-05-22"
 }

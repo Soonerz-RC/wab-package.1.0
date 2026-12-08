@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-05-23T15:41:21Z",
+  "generated_at": "2026-12-08T13:41:07Z",
   "leases": [
     {
       "acres": 160.0,
@@ -17947,7 +17947,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2195/I-2026-004410",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -17957,7 +17957,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "DUDLEY LAND COMPANY",
       "lessor": "EXCALIBUR ENERGY COMPANY INC",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-004410",
       "recording_date": "2026-04-28",
       "royalty": null,
@@ -22565,7 +22567,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2194/I-2026-004243",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -22575,7 +22577,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "MWR MINERAL PARTNERS LLC",
       "lessor": "HARPER FARMS LLC",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-004243",
       "recording_date": "2026-04-23",
       "royalty": null,
@@ -62265,7 +62270,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2188/I-2026-002873",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -62275,7 +62280,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "DUDLEY LAND COMPANY",
       "lessor": "HINZ, JIMMIE DALE AND NANCY 2017 REVOCABLE LIVING TRUST; HINZ, JIMMIE DALE TRUSTEE; HINZ, NANCY TRUSTEE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-002873",
       "recording_date": "2026-03-19",
       "royalty": null,
@@ -62287,7 +62295,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2188/I-2026-002873",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -62297,7 +62305,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "DUDLEY LAND COMPANY",
       "lessor": "HINZ, JIMMIE DALE AND NANCY 2017 REVOCABLE LIVING TRUST; HINZ, JIMMIE DALE TRUSTEE; HINZ, NANCY TRUSTEE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-002873",
       "recording_date": "2026-03-19",
       "royalty": null,
@@ -62309,7 +62320,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2188/I-2026-002873",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -62319,7 +62330,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "DUDLEY LAND COMPANY",
       "lessor": "HINZ, JIMMIE DALE AND NANCY 2017 REVOCABLE LIVING TRUST; HINZ, JIMMIE DALE TRUSTEE; HINZ, NANCY TRUSTEE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-002873",
       "recording_date": "2026-03-19",
       "royalty": null,
@@ -65191,7 +65205,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2187/I-2026-002735",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -65201,7 +65215,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "LAU, LINDA LEE ESTATE; YOKLEY, LAURA LAU",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-002735",
       "recording_date": "2026-03-17",
       "royalty": null,
@@ -66819,7 +66835,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2186/I-2026-002640",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -66829,7 +66845,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "DUDLEY LAND COMPANY",
       "lessor": "CROWDER, CONNIE LYNN TRUSTEE; THE CROWDER FAMILY TRUST",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-002640",
       "recording_date": "2026-03-13",
       "royalty": null,
@@ -72423,7 +72441,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2185/I-2026-002320",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -72433,7 +72451,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "NWR MINERAL PARTNERS LLC",
       "lessor": "BUGBEE, SUZANNE LIVING TRUST; BUGBEE, SUZANNE TRUSTEE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-002320",
       "recording_date": "2026-03-05",
       "royalty": null,
@@ -77065,7 +77085,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2184/I-2026-002178",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -77075,7 +77095,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "NWR MINERAL PARTNERS LLC",
       "lessor": "WILSON FAMILY MINERALS LLC",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-002178",
       "recording_date": "2026-03-02",
       "royalty": null,
@@ -82713,7 +82735,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2183/I-2026-002003",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -82723,7 +82745,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "DUDLEY LAND COMPANY",
       "lessor": "BROOKS, MICHAEL A. LIVING TRUST",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-002003",
       "recording_date": "2026-02-26",
       "royalty": null,
@@ -82735,7 +82760,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2183/I-2026-002002",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -82745,7 +82770,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "DUDLEY LAND COMPANY",
       "lessor": "BROOKS, OLIDINE REVOCABLE LIVING TRUST",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-002002",
       "recording_date": "2026-02-26",
       "royalty": null,
@@ -85793,7 +85821,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2183/I-2026-001951",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -85803,7 +85831,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "REDHAWK RESOURCES LLC",
       "lessor": "SCHREINER, GINGER",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-001951",
       "recording_date": "2026-02-24",
       "royalty": null,
@@ -93359,7 +93389,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3395/2026-1780",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -93369,9 +93399,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "BEAR ENERGY PARTNERS LLC",
       "lessor": "DAVID WIIST JR A MARRIED MAN DEALING IN HIS SOLE AND SEPARATE PROPERTY",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2026-1780_2026.pdf",
       "recording_date": "2026-02-19",
       "royalty": null,
@@ -93383,7 +93411,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3395/2026-1779",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -93393,9 +93421,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "BEAR ENERGY PARTNERS LLC",
       "lessor": "MHJ MINERALS LLC",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2026-1779_2026.pdf",
       "recording_date": "2026-02-19",
       "royalty": null,
@@ -93407,7 +93433,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3395/2026-1777",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -93417,9 +93443,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "BEAR ENERGY PARTNERS LLC",
       "lessor": "CONSOLIDATED RESOURCE COMPANY LLC",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2026-1777_2026.pdf",
       "recording_date": "2026-02-19",
       "royalty": null,
@@ -98689,7 +98713,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2181/I-2026-001527",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -98699,9 +98723,7 @@
       "legal_raw": "14-15N-20W-IM",
       "lessee": "WHITE OAK RESOURCES LLC",
       "lessor": "BCE-MACH II LLC",
-      "matched_tract_ids": [
-        "OR001"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-001527",
       "recording_date": "2026-02-12",
       "royalty": null,
@@ -100495,7 +100517,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2180/I-2026-001460",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -100505,7 +100527,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "DUDLEY LAND COMPANY",
       "lessor": "SHELTON, MARY DEANNE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-001460",
       "recording_date": "2026-02-11",
       "royalty": null,
@@ -100517,7 +100541,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2180/I-2026-001459",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -100527,7 +100551,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "DUDLEY LAND COMPANY",
       "lessor": "SNIDER, LARRY DEAN",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-001459",
       "recording_date": "2026-02-11",
       "royalty": null,
@@ -101551,7 +101577,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2180/I-2026-001414",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -101561,7 +101587,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "FLESHMAN AGENCY INC",
       "lessor": "DUSTIN DEAL LLC",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-001414",
       "recording_date": "2026-02-10",
       "royalty": null,
@@ -107328,7 +107356,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2179/I-2026-001294",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -107338,7 +107366,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "LAU, LINDA LEE ESTATE; LAU, MATTHEW",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-001294",
       "recording_date": "2026-02-06",
       "royalty": null,
@@ -107922,7 +107952,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3391/2026-1216",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -107932,9 +107962,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SILVER OAK NATURAL RESOURCES LLC",
       "lessor": "MEKUSUKEY OIL COMPANY LLC",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2026-1216_2026.pdf",
       "recording_date": "2026-02-06",
       "royalty": null,
@@ -110234,7 +110262,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3390/2026-1106",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -110244,9 +110272,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SUMMIT LAND COMPANY INC",
       "lessor": "GENEVA A GRAY TRUSTEE OF THE GRAY FAMILY REVOCABLE TRUST DATED SEPTEMBER 4 2014 AND ANY AMENDMENTS THERETO",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2026-1106_2026.pdf",
       "recording_date": "2026-02-04",
       "royalty": null,
@@ -115214,7 +115240,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2177/I-2026-000960",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -115224,7 +115250,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "HOWE, GARY; HOWE, NOLAN RAY ESTATE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-000960",
       "recording_date": "2026-01-29",
       "royalty": null,
@@ -115236,7 +115264,7 @@
     },
     {
       "acres": 320.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2177/I-2026-000959",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -115246,7 +115274,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "HOFFMAN, FRANCES L; HOFFMAN, GLENN M ATTORNEY IN FACT",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-000959",
       "recording_date": "2026-01-29",
       "royalty": null,
@@ -116578,7 +116608,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2177/I-2026-000933",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -116588,7 +116618,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "COOK, LISA HOWE; HOWE, NOLAN RAY ESTATE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-000933",
       "recording_date": "2026-01-28",
       "royalty": null,
@@ -116600,7 +116632,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2177/I-2026-000932",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -116610,7 +116642,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "HOWE, MIKE; HOWE, NOLAN RAY ESTATE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-000932",
       "recording_date": "2026-01-28",
       "royalty": null,
@@ -116622,7 +116656,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2177/I-2026-000931",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -116632,7 +116666,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "HOWE, NOLAN RAY ESTATE; LAUGHLIN, SHERRY HOWE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-000931",
       "recording_date": "2026-01-28",
       "royalty": null,
@@ -124520,7 +124556,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2175/I-2026-000606",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -124530,7 +124566,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "HOWE, OLAN KAY",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2026-000606",
       "recording_date": "2026-01-20",
       "royalty": null,
@@ -127094,7 +127132,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3387/2026-457",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -127104,9 +127142,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "MIDNIGHT OIL AND GAS LLC",
       "lessor": "TAMRA KERR A MARRIED WOMAN DEALING IN HER SOLE AND SEPARATE PROPERTY",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2026-457_2026.pdf",
       "recording_date": "2026-01-14",
       "royalty": null,
@@ -152983,7 +153019,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3383/2025-12361",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -152993,9 +153029,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "MIDNIGHT OIL AND GAS LLC",
       "lessor": "DAVID SPEAR A MARRIED MAN DEALING IN HIS SOLE AND SEPARATE PROPERTY",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-12361_2025.pdf",
       "recording_date": "2025-12-17",
       "royalty": null,
@@ -153007,7 +153041,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3383/2025-12360",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -153017,9 +153051,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "MIDNIGHT OIL AND GAS LLC",
       "lessor": "MARY LOU LOU SPEAR A SINGLE WOMAN",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-12360_2025.pdf",
       "recording_date": "2025-12-17",
       "royalty": null,
@@ -153031,7 +153063,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3383/2025-12359",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -153041,9 +153073,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "MIDNIGHT OIL AND GAS LLC",
       "lessor": "MARGIE MAE SMITH FKA MARGIE MAE SPEAR A SINGLE WOMEN",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-12359_2025.pdf",
       "recording_date": "2025-12-17",
       "royalty": null,
@@ -153891,7 +153921,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3383/2025-12241",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -153901,9 +153931,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SUMMIT LAND COMPANY INC",
       "lessor": "RONALD A GRAY TRUSTEE OF THE RONALD A GRAY TRUST A REVOCABLE TRUST DATED THE 8TH DAY OF SEPTEMBER 2004 AND ANY AMENDMENTS THERETO",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-12241_2025.pdf",
       "recording_date": "2025-12-16",
       "royalty": null,
@@ -153915,7 +153943,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3383/2025-12240",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -153925,9 +153953,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SUMMIT LAND COMPANY INC",
       "lessor": "CAROL JEAN GRAY AKA CAROL J GRAY TRUSTEE OF THE CAROL J GRAY LIVING TRUST DATED SEPTEMBER 20 1994 AND ANY AMENDMENTS THERETO",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-12240_2025.pdf",
       "recording_date": "2025-12-16",
       "royalty": null,
@@ -153939,7 +153965,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3383/2025-12239",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -153949,9 +153975,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SUMMIT LAND COMPANY INC",
       "lessor": "ALBERT D GRAY TRUSTEE OF THE GRAY FAMILY FOUNDATION AN OKLAHOMA CHARITABLE TRUST AND ANY AMENDMENTS THERETO",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-12239_2025.pdf",
       "recording_date": "2025-12-16",
       "royalty": null,
@@ -181617,7 +181641,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3380/2025-11572",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -181627,9 +181651,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "MIDNIGHT OIL AND GAS LLC",
       "lessor": "LLOYD ROSS A SINGLE MAN",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-11572_2025.pdf",
       "recording_date": "2025-11-26",
       "royalty": null,
@@ -193380,7 +193402,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3378/2025-11076",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -193390,9 +193412,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "CLASSIC RESOURCES LLC",
       "lessor": "GAIL SLOOP TRUSTEE OF THE GAIL SLOOP FAMILY TRUST DATED THE 11TH DAY OF MAY 2020",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-11076_2025.pdf",
       "recording_date": "2025-11-17",
       "royalty": null,
@@ -193404,7 +193424,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3378/2025-11075",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -193414,9 +193434,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "CLASSIC RESOURCES LLC",
       "lessor": "JOHN C WEST TRUSTEE OF THE CAROLYN F LAPPIN TRUST DATED FEBRUARY 12 2003 AS AMENDED JANUARY 17 2007",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-11075_2025.pdf",
       "recording_date": "2025-11-17",
       "royalty": null,
@@ -195034,7 +195052,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3378/2025-11025",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -195044,9 +195062,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "MIDNIGHT OIL AND GAS LLC",
       "lessor": "INTEGRITY OIL AND GAS LLC",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-11025_2025.pdf",
       "recording_date": "2025-11-14",
       "royalty": null,
@@ -195102,7 +195118,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3378/2025-11022",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -195112,9 +195128,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "MIDNIGHT OIL AND GAS LLC",
       "lessor": "MARY MARTHA SPEAR AND LISA A ENGELKE TRUSTEES OF THE SPEAR 2014 REVOCABLE TRUST DATED JANUARY 23 2014",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-11022_2025.pdf",
       "recording_date": "2025-11-14",
       "royalty": null,
@@ -195126,7 +195140,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3378/2025-11021",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -195136,9 +195150,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "MIDNIGHT OIL AND GAS LLC",
       "lessor": "JERRY E SHINN A SINGLE MAN",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-11021_2025.pdf",
       "recording_date": "2025-11-14",
       "royalty": null,
@@ -195150,7 +195162,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3378/2025-11020",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -195160,9 +195172,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "MIDNIGHT OIL AND GAS LLC",
       "lessor": "SHERRY DENE PEARCY A MARRIED WOMAN DEALING IN HER SOLE AND SEPARATE PROPERTY",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-11020_2025.pdf",
       "recording_date": "2025-11-14",
       "royalty": null,
@@ -195174,7 +195184,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3378/2025-11019",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -195184,9 +195194,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "MIDNIGHT OIL AND GAS LLC",
       "lessor": "BRUCE D HOTZ TRUSTEE OF THE MICHAEL L HOTZ GST EXEMPT RESIDUARY TRUST",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-11019_2025.pdf",
       "recording_date": "2025-11-14",
       "royalty": null,
@@ -195198,7 +195206,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3377/2025-11018",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -195208,9 +195216,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "MIDNIGHT OIL AND GAS LLC",
       "lessor": "MIKE HOTZ A SINGLE MAN",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-11018_2025.pdf",
       "recording_date": "2025-11-14",
       "royalty": null,
@@ -195222,7 +195228,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3377/2025-11017",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -195232,9 +195238,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "MIDNIGHT OIL AND GAS LLC",
       "lessor": "BRUCE D HOTZ TRUSTEE OF THE BRUCE D HOTZ GST EXEMPT RESIDUARY TRUST",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-11017_2025.pdf",
       "recording_date": "2025-11-14",
       "royalty": null,
@@ -195246,7 +195250,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3377/2025-11016",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -195256,9 +195260,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "MIDNIGHT OIL AND GAS LLC",
       "lessor": "BRUCE D HOTZ A MARRIED MAN DEALING IN HIS SOLE AND SEPARATE PROPERTY",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-11016_2025.pdf",
       "recording_date": "2025-11-14",
       "royalty": null,
@@ -197338,7 +197340,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2163/I-2025-011853",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -197348,7 +197350,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "NWR MINERAL PARTNERS LLC",
       "lessor": "BELLUSCI, SHARON CO-TRUSTEE; CRANDALL, RODERIC TESTAMENTARY TRUST; FOUTZ, JACQUELINE CO-TRUSTEE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-011853",
       "recording_date": "2025-11-13",
       "royalty": null,
@@ -210082,7 +210086,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2161/I-2025-011395",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -210092,7 +210096,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "NWR MINERAL PARTNERS LLC",
       "lessor": "LEWIS FAMILY MINERAL TRUST; LEWIS, RICHARD J. TRUSTEE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-011395",
       "recording_date": "2025-11-03",
       "royalty": null,
@@ -215276,7 +215282,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3374/2025-10318",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -215286,9 +215292,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "MIDNIGHT OIL AND GAS LLC",
       "lessor": "OGI MINERALS LLC",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-10318_2025.pdf",
       "recording_date": "2025-10-28",
       "royalty": null,
@@ -215300,7 +215304,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3374/2025-10317",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -215310,9 +215314,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "MIDNIGHT OIL AND GAS LLC",
       "lessor": "INTEGRITY OIL AND GAS LLC",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-10317_2025.pdf",
       "recording_date": "2025-10-28",
       "royalty": null,
@@ -215324,7 +215326,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3374/2025-10316",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -215334,9 +215336,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "MIDNIGHT OIL AND GAS LLC",
       "lessor": "FOSSIL CREEK LAND COMPANY AN OKLAHOMA CORPORATION",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-10316_2025.pdf",
       "recording_date": "2025-10-28",
       "royalty": null,
@@ -215348,7 +215348,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3374/2025-10315",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -215358,9 +215358,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "MIDNIGHT OIL AND GAS LLC",
       "lessor": "COTTINGHAM CONSULTING LLC",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-10315_2025.pdf",
       "recording_date": "2025-10-28",
       "royalty": null,
@@ -225294,7 +225292,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3372/2025-9938",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -225304,9 +225302,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "CLASSIC RESOURCES LLC",
       "lessor": "DENNIS MARTIN MCCLAIN TRUSTEE OF THE DENNIS MARTIN MCCLAIN IRREVOCABLE TRUST DATED APRIL 6 2010",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-9938_2025.pdf",
       "recording_date": "2025-10-20",
       "royalty": null,
@@ -227342,7 +227338,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2158/I-2025-010817",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -227352,7 +227348,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "GREEN FAMILY TRUST; GREEN, JOHN M. TRUSTEE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-010817",
       "recording_date": "2025-10-17",
       "royalty": null,
@@ -227430,7 +227428,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2158/I-2025-010814",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -227440,7 +227438,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "LACY, LEON",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-010814",
       "recording_date": "2025-10-17",
       "royalty": null,
@@ -227452,7 +227453,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2158/I-2025-010814",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -227462,7 +227463,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "LACY, LEON",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-010814",
       "recording_date": "2025-10-17",
       "royalty": null,
@@ -228244,7 +228248,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2158/I-2025-010784",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -228254,7 +228258,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "28 MINERALS LLC",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-010784",
       "recording_date": "2025-10-17",
       "royalty": null,
@@ -228266,7 +228273,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2158/I-2025-010784",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -228276,7 +228283,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "28 MINERALS LLC",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-010784",
       "recording_date": "2025-10-17",
       "royalty": null,
@@ -228288,7 +228298,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2158/I-2025-010784",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -228298,7 +228308,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "28 MINERALS LLC",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-010784",
       "recording_date": "2025-10-17",
       "royalty": null,
@@ -228310,7 +228323,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2158/I-2025-010783",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -228320,7 +228333,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "CHEEK, DARLA; SAWATZKY, LEROY M ESTATE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-010783",
       "recording_date": "2025-10-17",
       "royalty": null,
@@ -228332,7 +228348,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2158/I-2025-010783",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -228342,7 +228358,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "CHEEK, DARLA; SAWATZKY, LEROY M ESTATE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-010783",
       "recording_date": "2025-10-17",
       "royalty": null,
@@ -228354,7 +228373,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2158/I-2025-010783",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -228364,7 +228383,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "CHEEK, DARLA; SAWATZKY, LEROY M ESTATE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-010783",
       "recording_date": "2025-10-17",
       "royalty": null,
@@ -244084,7 +244106,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3368/2025-9049",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -244094,9 +244116,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SILVER OAK NATURAL RESOURCES LLC",
       "lessor": "JEANNE E RIDLE BAILEY ATTORNEY IN FACT FOR JAMES YOUNG AKA JAMES A YOUNG AKA JAMES ASHLEY YOUNG A SINGLE MAN",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-9049_2025.pdf",
       "recording_date": "2025-10-01",
       "royalty": null,
@@ -244152,7 +244172,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3368/2025-9046",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -244162,9 +244182,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SILVER OAK NATURAL RESOURCES LLC",
       "lessor": "SHAWNDA JAQUES A MARRIED WOMAN DEALING IN HER SOLE AND SEPARATE PROPERTY",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-9046_2025.pdf",
       "recording_date": "2025-10-01",
       "royalty": null,
@@ -244220,7 +244238,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3368/2025-9043",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -244230,9 +244248,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SILVER OAK NATURAL RESOURCES LLC",
       "lessor": "ANACHRISTY MCCALLISTER A SINGLE WOMAN",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-9043_2025.pdf",
       "recording_date": "2025-10-01",
       "royalty": null,
@@ -244376,7 +244392,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3368/2025-9036",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -244386,9 +244402,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SILVER OAK NATURAL RESOURCES LLC",
       "lessor": "GUTIERREZ FAMILY TRUST",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-9036_2025.pdf",
       "recording_date": "2025-10-01",
       "royalty": null,
@@ -247486,7 +247500,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2653/I-2025-005904",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -247496,9 +247510,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "ARCHULETTA, AMY",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-005904",
       "recording_date": "2025-09-26",
       "royalty": null,
@@ -247774,7 +247786,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2154/I-2025-009931",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -247784,7 +247796,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "SAWATZKY, MARION",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009931",
       "recording_date": "2025-09-26",
       "royalty": null,
@@ -247796,7 +247811,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2154/I-2025-009931",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -247806,7 +247821,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "SAWATZKY, MARION",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009931",
       "recording_date": "2025-09-26",
       "royalty": null,
@@ -247818,7 +247836,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2154/I-2025-009931",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -247828,7 +247846,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "SAWATZKY, MARION",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009931",
       "recording_date": "2025-09-26",
       "royalty": null,
@@ -249622,7 +249643,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2153/I-2025-009835",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -249632,7 +249653,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "FAULKNER, LILLIAN LEE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009835",
       "recording_date": "2025-09-23",
       "royalty": null,
@@ -249644,7 +249668,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2153/I-2025-009835",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -249654,7 +249678,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "FAULKNER, LILLIAN LEE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009835",
       "recording_date": "2025-09-23",
       "royalty": null,
@@ -254088,7 +254115,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2652/I-2025-005768",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -254098,9 +254125,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "JARRETT, CARY DENNIS",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-005768",
       "recording_date": "2025-09-19",
       "royalty": null,
@@ -264868,7 +264893,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2152/I-2025-009518",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -264878,7 +264903,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "FOWLER, MICHAEL WAYNE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009518",
       "recording_date": "2025-09-16",
       "royalty": null,
@@ -264890,7 +264918,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2152/I-2025-009518",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -264900,7 +264928,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "FOWLER, MICHAEL WAYNE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009518",
       "recording_date": "2025-09-16",
       "royalty": null,
@@ -270792,7 +270823,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2151/I-2025-009291",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -270802,7 +270833,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "FOWLER, DENNIS CROSBY CO-TRUSTEE; FOWLER, DENNIS V. TRUST; FOWLER, TOM THAYER CO-TRUSTEE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009291",
       "recording_date": "2025-09-11",
       "royalty": null,
@@ -270814,7 +270848,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2151/I-2025-009291",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -270824,7 +270858,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "FOWLER, DENNIS CROSBY CO-TRUSTEE; FOWLER, DENNIS V. TRUST; FOWLER, TOM THAYER CO-TRUSTEE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009291",
       "recording_date": "2025-09-11",
       "royalty": null,
@@ -270836,7 +270873,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2151/I-2025-009290",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -270846,7 +270883,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "MEGET, JOANN GLORIA TRUSTEE; MEGET, MARK AND JOANN LIVING TRUST; MEGET, MARK LYNN TRUSTEE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009290",
       "recording_date": "2025-09-11",
       "royalty": null,
@@ -270858,7 +270898,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2151/I-2025-009290",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -270868,7 +270908,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "MEGET, JOANN GLORIA TRUSTEE; MEGET, MARK AND JOANN LIVING TRUST; MEGET, MARK LYNN TRUSTEE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009290",
       "recording_date": "2025-09-11",
       "royalty": null,
@@ -270880,7 +270923,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2151/I-2025-009290",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -270890,7 +270933,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "MEGET, JOANN GLORIA TRUSTEE; MEGET, MARK AND JOANN LIVING TRUST; MEGET, MARK LYNN TRUSTEE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009290",
       "recording_date": "2025-09-11",
       "royalty": null,
@@ -270902,7 +270948,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2151/I-2025-009289",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -270912,7 +270958,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "SAWATZKY, GRACE; SAWATZKY, ORLIE ESTATE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009289",
       "recording_date": "2025-09-11",
       "royalty": null,
@@ -270924,7 +270973,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2151/I-2025-009289",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -270934,7 +270983,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "SAWATZKY, GRACE; SAWATZKY, ORLIE ESTATE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009289",
       "recording_date": "2025-09-11",
       "royalty": null,
@@ -270946,7 +270998,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2151/I-2025-009289",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -270956,7 +271008,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "SAWATZKY, GRACE; SAWATZKY, ORLIE ESTATE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009289",
       "recording_date": "2025-09-11",
       "royalty": null,
@@ -270968,7 +271023,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2151/I-2025-009288",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -270978,7 +271033,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "SAWATZKY, KEITHEN; SAWATZKY, ORLIE ESTATE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009288",
       "recording_date": "2025-09-11",
       "royalty": null,
@@ -270990,7 +271048,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2151/I-2025-009288",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -271000,7 +271058,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "SAWATZKY, KEITHEN; SAWATZKY, ORLIE ESTATE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009288",
       "recording_date": "2025-09-11",
       "royalty": null,
@@ -271012,7 +271073,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2151/I-2025-009288",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -271022,7 +271083,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "SAWATZKY, KEITHEN; SAWATZKY, ORLIE ESTATE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009288",
       "recording_date": "2025-09-11",
       "royalty": null,
@@ -271034,7 +271098,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2151/I-2025-009287",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -271044,7 +271108,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "SAWATZKY, ORLIE ESTATE; SAWATZKY, STEVE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009287",
       "recording_date": "2025-09-11",
       "royalty": null,
@@ -271056,7 +271123,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2151/I-2025-009287",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -271066,7 +271133,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "SAWATZKY, ORLIE ESTATE; SAWATZKY, STEVE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009287",
       "recording_date": "2025-09-11",
       "royalty": null,
@@ -271078,7 +271148,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2151/I-2025-009287",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -271088,7 +271158,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "SAWATZKY, ORLIE ESTATE; SAWATZKY, STEVE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009287",
       "recording_date": "2025-09-11",
       "royalty": null,
@@ -271100,7 +271173,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2151/I-2025-009285",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -271110,7 +271183,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "SAWATZKY, MICHAEL; SAWATZKY, ORLIE ESTATE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009285",
       "recording_date": "2025-09-11",
       "royalty": null,
@@ -271122,7 +271198,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2151/I-2025-009285",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -271132,7 +271208,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "SAWATZKY, MICHAEL; SAWATZKY, ORLIE ESTATE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009285",
       "recording_date": "2025-09-11",
       "royalty": null,
@@ -271144,7 +271223,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2151/I-2025-009285",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -271154,7 +271233,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "LITTLE BEAR RESOURCES LLC",
       "lessor": "SAWATZKY, MICHAEL; SAWATZKY, ORLIE ESTATE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-009285",
       "recording_date": "2025-09-11",
       "royalty": null,
@@ -309459,7 +309541,7 @@
     },
     {
       "acres": 640.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2643/I-2025-004582",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -309469,9 +309551,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "LEGACY MINERAL GROUP LLC",
       "lessor": "LAUGHLIN, THOMAS E. JR",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-004582",
       "recording_date": "2025-07-30",
       "royalty": null,
@@ -312233,7 +312313,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2142/I-2025-007638",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -312243,7 +312323,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "UNITED LAND COMPANY, LLC",
       "lessor": "DENNIS, BILLIE REVOCABLE TRUST; MOELLER, SCOTT TRUSTEE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-007638",
       "recording_date": "2025-07-28",
       "royalty": null,
@@ -314279,7 +314361,7 @@
     },
     {
       "acres": 640.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2642/I-2025-004471",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -314289,9 +314371,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "LEGACY MINERAL GROUP LLC",
       "lessor": "MCDANIEL, C.V. III",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-004471",
       "recording_date": "2025-07-25",
       "royalty": null,
@@ -330024,7 +330104,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2139/I-2025-006992",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -330034,7 +330114,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "SHRIDE, CAROL SUE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-006992",
       "recording_date": "2025-07-08",
       "royalty": null,
@@ -330046,7 +330128,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2139/I-2025-006992",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -330056,7 +330138,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "SHRIDE, CAROL SUE",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-006992",
       "recording_date": "2025-07-08",
       "royalty": null,
@@ -330068,7 +330152,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2139/I-2025-006991",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -330078,7 +330162,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "TENNANT, PAULA K",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-006991",
       "recording_date": "2025-07-08",
       "royalty": null,
@@ -330508,7 +330594,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2139/I-2025-006975",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -330518,7 +330604,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "RICHARDS, ALLISON; SHRIDE, ALLISON",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-006975",
       "recording_date": "2025-07-08",
       "royalty": null,
@@ -330530,7 +330618,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2139/I-2025-006975",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -330540,7 +330628,9 @@
       "legal_raw": "16-12N-16W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "RICHARDS, ALLISON; SHRIDE, ALLISON",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min037"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-006975",
       "recording_date": "2025-07-08",
       "royalty": null,
@@ -332866,7 +332956,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2638/I-2025-003982",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -332876,9 +332966,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "ANEVAY RESOURCES LLC",
       "lessor": "BOKF, SUCC TTEE; KLEIN FAMILY RECONSTITUTED MINERAL TRUST",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-003982",
       "recording_date": "2025-07-02",
       "royalty": null,
@@ -332890,7 +332978,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2638/I-2025-003982",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -332900,9 +332988,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "ANEVAY RESOURCES LLC",
       "lessor": "BOKF, SUCC TTEE; KLEIN FAMILY RECONSTITUTED MINERAL TRUST",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-003982",
       "recording_date": "2025-07-02",
       "royalty": null,
@@ -340556,7 +340642,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2636/I-2025-003764",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -340566,9 +340652,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "GRAYTON ENERGY LLC",
       "lessor": "FREDERICKSBURG ROYALTY LTD",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-003764",
       "recording_date": "2025-06-23",
       "royalty": null,
@@ -340580,7 +340664,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2636/I-2025-003764",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -340590,9 +340674,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "GRAYTON ENERGY LLC",
       "lessor": "FREDERICKSBURG ROYALTY LTD",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-003764",
       "recording_date": "2025-06-23",
       "royalty": null,
@@ -340604,7 +340686,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2636/I-2025-003763",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -340614,9 +340696,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "GRAYTON ENERGY LLC",
       "lessor": "BHCH MINERAL LTD",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-003763",
       "recording_date": "2025-06-23",
       "royalty": null,
@@ -340628,7 +340708,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2636/I-2025-003763",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -340638,9 +340718,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "GRAYTON ENERGY LLC",
       "lessor": "BHCH MINERAL LTD",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-003763",
       "recording_date": "2025-06-23",
       "royalty": null,
@@ -346845,7 +346923,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3352/2025-5317",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -346855,9 +346933,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SILVER OAK NATURAL RESOURCES LLC",
       "lessor": "DRAKE SMITH LLC",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-5317_2025.pdf",
       "recording_date": "2025-06-18",
       "royalty": null,
@@ -346891,7 +346967,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3352/2025-5315",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -346901,9 +346977,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SILVER OAK NATURAL RESOURCES LLC",
       "lessor": "SANDERSON FAMILY TRUST DATED 05/09/1996",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-5315_2025.pdf",
       "recording_date": "2025-06-18",
       "royalty": null,
@@ -361833,7 +361907,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2632/I-2025-003361",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -361843,9 +361917,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "KAISER-FRANCIS OIL COMPANY",
       "lessor": "MILTON H BERRY REVOCABLE TRUST",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-003361",
       "recording_date": "2025-06-04",
       "royalty": null,
@@ -374448,7 +374520,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2629/I-2025-003050",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -374458,9 +374530,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "OSTRICH LAND SERVICES LLC",
       "lessor": "ALBERT L ANTHONY & DUNNIE L ANTHONY REVOCABALE TRUST; ANTHONY, ALBERT L, TTEE; ANTHONY, DUNNIE L, TTEE",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-003050",
       "recording_date": "2025-05-21",
       "royalty": null,
@@ -374472,7 +374542,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2629/I-2025-003050",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -374482,9 +374552,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "OSTRICH LAND SERVICES LLC",
       "lessor": "ALBERT L ANTHONY & DUNNIE L ANTHONY REVOCABALE TRUST; ANTHONY, ALBERT L, TTEE; ANTHONY, DUNNIE L, TTEE",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-003050",
       "recording_date": "2025-05-21",
       "royalty": null,
@@ -394304,7 +394372,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2626/I-2025-002641",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -394314,9 +394382,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "DOGGETT INC",
       "lessor": "GBK INTERNATIONAL GROUP LTD",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-002641",
       "recording_date": "2025-05-02",
       "royalty": null,
@@ -394328,7 +394394,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2626/I-2025-002641",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -394338,9 +394404,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "DOGGETT INC",
       "lessor": "GBK INTERNATIONAL GROUP LTD",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-002641",
       "recording_date": "2025-05-02",
       "royalty": null,
@@ -407425,7 +407489,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3343/2025-3492",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -407435,9 +407499,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "PUZZLEROCK RESOURCES LLC",
       "lessor": "TPC MINERALS LLC",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-3492_2025.pdf",
       "recording_date": "2025-04-23",
       "royalty": null,
@@ -407449,7 +407511,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3343/2025-3491",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -407459,9 +407521,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "PUZZLEROCK RESOURCES LLC",
       "lessor": "GBK INTERNATIONAL GROUP LTD",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-3491_2025.pdf",
       "recording_date": "2025-04-23",
       "royalty": null,
@@ -410019,7 +410079,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2624/I-2025-002336",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -410029,9 +410089,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "FORSMAN, CHARLOTTE ELISE, SUCC TTEE; PATRICK K FORSMAN TRUST",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-002336",
       "recording_date": "2025-04-21",
       "royalty": null,
@@ -410095,7 +410153,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2624/I-2025-002333",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -410105,9 +410163,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "OGI INC",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-002333",
       "recording_date": "2025-04-21",
       "royalty": null,
@@ -410119,7 +410175,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2624/I-2025-002333",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -410129,9 +410185,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "OGI INC",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-002333",
       "recording_date": "2025-04-21",
       "royalty": null,
@@ -432209,7 +432263,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2620/I-2025-001833",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -432219,9 +432273,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "HUNTER MILLER FAMILY LLC",
       "lessor": "TAYLOR MANAGEMENTS LLC",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-001833",
       "recording_date": "2025-04-01",
       "royalty": null,
@@ -432233,7 +432285,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2620/I-2025-001833",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -432243,9 +432295,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "HUNTER MILLER FAMILY LLC",
       "lessor": "TAYLOR MANAGEMENTS LLC",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-001833",
       "recording_date": "2025-04-01",
       "royalty": null,
@@ -437164,7 +437214,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2118/I-2025-003148",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -437174,7 +437224,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "JENKINS, ANN - TRUSTEE; JENKINS, WILLIAM L. FAMILY TRUST",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-003148",
       "recording_date": "2025-03-31",
       "royalty": null,
@@ -453836,7 +453889,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3337/2025-2191",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -453846,9 +453899,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "PUZZLEROCK RESOURCES LLC AN OKLAHOMA LIMITED LIABILITY COMPANY",
       "lessor": "ALESIA A BELTER AND MICHAEL C BELTER WIFE AND HUSBAND",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-2191_2025.pdf",
       "recording_date": "2025-03-14",
       "royalty": null,
@@ -453926,7 +453977,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3337/2025-2188",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -453936,9 +453987,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "PUZZLEROCK RESOURCES LLC AN OKLAHOMA LIMITED LIABILITY COMPANY",
       "lessor": "CALVIN G OPITZ AND LESLIE ANN OPITZ HUSBAND AND WIFE",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-2188_2025.pdf",
       "recording_date": "2025-03-14",
       "royalty": null,
@@ -454016,7 +454065,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3337/2025-2185",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -454026,9 +454075,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "PUZZLEROCK RESOURCES LLC AN OKLAHOMA LIMITED LIABILITY COMPANY",
       "lessor": "ANTHONY W BARGER AKA WAYNE BARGER AND DEANNA L BARGER HUSBAND AND WIFE",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2025-2185_2025.pdf",
       "recording_date": "2025-03-14",
       "royalty": null,
@@ -459316,7 +459363,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2113/I-2025-002382",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -459326,7 +459373,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "COOK, GAYLEEN",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-002382",
       "recording_date": "2025-03-11",
       "royalty": null,
@@ -459338,7 +459388,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2113/I-2025-002382",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -459348,7 +459398,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "COOK, GAYLEEN",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-002382",
       "recording_date": "2025-03-11",
       "royalty": null,
@@ -462770,7 +462823,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2616/I-2025-001275",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -462780,9 +462833,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "ANEVAY RESOURCES, LLC",
       "lessor": "BURCKHALTER FAMILY TRUST; FALLING, ROBERT L, CO TTEE; HICKS, JOESPH D, CO TTEE",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-001275",
       "recording_date": "2025-03-07",
       "royalty": null,
@@ -462794,7 +462845,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2616/I-2025-001274",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -462804,9 +462855,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "ANEVAY RESOURCES, LLC",
       "lessor": "HIGGINS, DANIEL GRANT",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-001274",
       "recording_date": "2025-03-07",
       "royalty": null,
@@ -463120,7 +463169,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2616/I-2025-001265",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -463130,9 +463179,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "DANIEL, JASON MATTHEW",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-001265",
       "recording_date": "2025-03-07",
       "royalty": null,
@@ -468769,7 +468816,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2615/I-2025-001122",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -468779,9 +468826,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "SAFE-N-SOUND LAND COMPANY, LLC",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-001122",
       "recording_date": "2025-03-05",
       "royalty": null,
@@ -468793,7 +468838,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2615/I-2025-001122",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -468803,9 +468848,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "SAFE-N-SOUND LAND COMPANY, LLC",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-001122",
       "recording_date": "2025-03-05",
       "royalty": null,
@@ -470031,7 +470074,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2615/I-2025-001081",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -470041,9 +470084,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "DANIEL, PATRICK MICHAEL",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-001081",
       "recording_date": "2025-03-04",
       "royalty": null,
@@ -470085,7 +470126,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2615/I-2025-001079",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -470095,9 +470136,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "MICHAEL S FORSMAN FAMILY TRUST",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-001079",
       "recording_date": "2025-03-04",
       "royalty": null,
@@ -470169,7 +470208,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2615/I-2025-001076",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -470179,9 +470218,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "HUNTER, DEBORAH FORSMAN",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-001076",
       "recording_date": "2025-03-04",
       "royalty": null,
@@ -480786,7 +480823,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2613/I-2025-000904",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -480796,9 +480833,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "DANIEL, BRIAN ELLIS",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-000904",
       "recording_date": "2025-02-24",
       "royalty": null,
@@ -506411,7 +506446,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2609/I-2025-000453",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -506421,9 +506456,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "REDHAWK RESOURCES LLC",
       "lessor": "DAVIS, GUY STEPHEN",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-000453",
       "recording_date": "2025-01-27",
       "royalty": null,
@@ -506435,7 +506468,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2609/I-2025-000453",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -506445,9 +506478,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "REDHAWK RESOURCES LLC",
       "lessor": "DAVIS, GUY STEPHEN",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-000453",
       "recording_date": "2025-01-27",
       "royalty": null,
@@ -519114,7 +519145,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2608/I-2025-000216",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -519124,9 +519155,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "KEYSTONE ENERGY LLC",
       "lessor": "PENTAGON OIL COMPANY",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-000216",
       "recording_date": "2025-01-14",
       "royalty": null,
@@ -519138,7 +519167,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2608/I-2025-000216",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -519148,9 +519177,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "KEYSTONE ENERGY LLC",
       "lessor": "PENTAGON OIL COMPANY",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-000216",
       "recording_date": "2025-01-14",
       "royalty": null,
@@ -523232,7 +523259,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2104/I-2025-000303",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -523242,7 +523269,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "MALLISON, WILLIAM H (HANK); MALLISON, WILLIAM H III",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2025-000303",
       "recording_date": "2025-01-13",
       "royalty": null,
@@ -527915,7 +527945,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2606/I-2025-000034",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -527925,9 +527955,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "KEYSTONE ENERGY LLC",
       "lessor": "CHAPARRAL ROYALTY COMPANY",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-000034",
       "recording_date": "2025-01-06",
       "royalty": null,
@@ -527939,7 +527967,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2606/I-2025-000034",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -527949,9 +527977,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "KEYSTONE ENERGY LLC",
       "lessor": "CHAPARRAL ROYALTY COMPANY",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2025-000034",
       "recording_date": "2025-01-06",
       "royalty": null,
@@ -531725,7 +531751,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2606/I-2024-007985",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -531735,9 +531761,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "GBK INTERNATIONAL GROUP, LTD",
       "lessor": "RATZLAFF-MEDINA, TERESA K.",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-007985",
       "recording_date": "2024-12-27",
       "royalty": null,
@@ -531749,7 +531773,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2606/I-2024-007985",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -531759,9 +531783,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "GBK INTERNATIONAL GROUP, LTD",
       "lessor": "RATZLAFF-MEDINA, TERESA K.",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-007985",
       "recording_date": "2024-12-27",
       "royalty": null,
@@ -532609,7 +532631,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2101/I-2024-010024",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -532619,7 +532641,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "BRASHEAR, JANET MALLISON",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2024-010024",
       "recording_date": "2024-12-27",
       "royalty": null,
@@ -532631,7 +532656,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2101/I-2024-010023",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -532641,7 +532666,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "MALLISON, SCOTT W",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2024-010023",
       "recording_date": "2024-12-27",
       "royalty": null,
@@ -533999,7 +534027,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2606/I-2024-007960",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -534009,9 +534037,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "HUNTER MILLER FAMILY, LLC",
       "lessor": "TAYLOR MANAGEMENT, LLC",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-007960",
       "recording_date": "2024-12-23",
       "royalty": null,
@@ -534023,7 +534049,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2606/I-2024-007960",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -534033,9 +534059,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "HUNTER MILLER FAMILY, LLC",
       "lessor": "TAYLOR MANAGEMENT, LLC",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-007960",
       "recording_date": "2024-12-23",
       "royalty": null,
@@ -534047,7 +534071,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2606/I-2024-007960",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -534057,9 +534081,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "HUNTER MILLER FAMILY, LLC",
       "lessor": "TAYLOR MANAGEMENT, LLC",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-007960",
       "recording_date": "2024-12-23",
       "royalty": null,
@@ -534071,7 +534093,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2606/I-2024-007960",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -534081,9 +534103,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "HUNTER MILLER FAMILY, LLC",
       "lessor": "TAYLOR MANAGEMENT, LLC",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-007960",
       "recording_date": "2024-12-23",
       "royalty": null,
@@ -534095,7 +534115,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2606/I-2024-007960",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -534105,9 +534125,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "HUNTER MILLER FAMILY, LLC",
       "lessor": "TAYLOR MANAGEMENT, LLC",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-007960",
       "recording_date": "2024-12-23",
       "royalty": null,
@@ -534119,7 +534137,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2606/I-2024-007960",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -534129,9 +534147,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "HUNTER MILLER FAMILY, LLC",
       "lessor": "TAYLOR MANAGEMENT, LLC",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-007960",
       "recording_date": "2024-12-23",
       "royalty": null,
@@ -535605,7 +535621,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": false,
+      "affects_owned_tracts": true,
       "book_page": "2101/I-2024-009921",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -535615,7 +535631,10 @@
       "legal_raw": "33-12N-15W-IM",
       "lessee": "UNITED LAND COMPANY LLC",
       "lessor": "JENKINS FAMILY FARMS LLC",
-      "matched_tract_ids": [],
+      "matched_tract_ids": [
+        "Min039",
+        "Min040"
+      ],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2024-009921",
       "recording_date": "2024-12-23",
       "royalty": null,
@@ -540555,7 +540574,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2604/I-2024-007798",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -540565,9 +540584,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "REDHAWK RESOURCES LLC",
       "lessor": "COCHRAN FAMILY LLC; HOLLIS, CHRISTINA MANAGER",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-007798",
       "recording_date": "2024-12-18",
       "royalty": null,
@@ -540579,7 +540596,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2604/I-2024-007798",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -540589,9 +540606,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "REDHAWK RESOURCES LLC",
       "lessor": "COCHRAN FAMILY LLC; HOLLIS, CHRISTINA MANAGER",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-007798",
       "recording_date": "2024-12-18",
       "royalty": null,
@@ -550841,7 +550856,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2603/I-2024-007659",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -550851,9 +550866,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "KEYSTONE ENERGY LLC",
       "lessor": "COLONIAL ROYALTIES LIMITED PARTNERSHIP",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-007659",
       "recording_date": "2024-12-12",
       "royalty": null,
@@ -550865,7 +550878,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2603/I-2024-007659",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -550875,9 +550888,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "KEYSTONE ENERGY LLC",
       "lessor": "COLONIAL ROYALTIES LIMITED PARTNERSHIP",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-007659",
       "recording_date": "2024-12-12",
       "royalty": null,
@@ -567510,7 +567521,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2597/I-2024-006998",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -567520,9 +567531,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "GREENHEAD RESOURCES LLC",
       "lessor": "CAPLE, PEGGY JAME",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-006998",
       "recording_date": "2024-11-07",
       "royalty": null,
@@ -567534,7 +567543,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2597/I-2024-006998",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -567544,9 +567553,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "GREENHEAD RESOURCES LLC",
       "lessor": "CAPLE, PEGGY JAME",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-006998",
       "recording_date": "2024-11-07",
       "royalty": null,
@@ -567558,7 +567565,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2597/I-2024-006997",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -567568,9 +567575,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "GREENHEAD RESOURCES LLC",
       "lessor": "CALHOUN, GEORGIANNA",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-006997",
       "recording_date": "2024-11-07",
       "royalty": null,
@@ -567582,7 +567587,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2597/I-2024-006997",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -567592,9 +567597,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "GREENHEAD RESOURCES LLC",
       "lessor": "CALHOUN, GEORGIANNA",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-006997",
       "recording_date": "2024-11-07",
       "royalty": null,
@@ -590846,7 +590849,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2593/I-2024-006327",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -590856,9 +590859,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "GREENHEAD RESOURCES LLC",
       "lessor": "HALL, ARLON DAYLE; HALL, AUDRIE S.",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-006327",
       "recording_date": "2024-10-03",
       "royalty": null,
@@ -590870,7 +590871,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2593/I-2024-006327",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -590880,9 +590881,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "GREENHEAD RESOURCES LLC",
       "lessor": "HALL, ARLON DAYLE; HALL, AUDRIE S.",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-006327",
       "recording_date": "2024-10-03",
       "royalty": null,
@@ -590894,7 +590893,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2593/I-2024-006326",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -590904,9 +590903,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "GREENHEAD RESOURCES LLC",
       "lessor": "REYNOLDS, JAMES LEONARD",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-006326",
       "recording_date": "2024-10-03",
       "royalty": null,
@@ -591710,7 +591707,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2592/I-2024-006296",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -591720,9 +591717,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "REDHAWK RESOURCES LLC",
       "lessor": "JOYCE, SANDRA L, TTEE; SANDRA L. JOYCE REVOCABLE TRUST",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-006296",
       "recording_date": "2024-09-30",
       "royalty": null,
@@ -591734,7 +591729,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2592/I-2024-006296",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -591744,9 +591739,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "REDHAWK RESOURCES LLC",
       "lessor": "JOYCE, SANDRA L, TTEE; SANDRA L. JOYCE REVOCABLE TRUST",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-006296",
       "recording_date": "2024-09-30",
       "royalty": null,
@@ -628188,7 +628181,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2586/I-2024-005254",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -628198,9 +628191,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "Upland Operating LLC",
       "lessor": "OGI INC",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-005254",
       "recording_date": "2024-08-19",
       "royalty": null,
@@ -628212,7 +628203,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2586/I-2024-005254",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -628222,9 +628213,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "Upland Operating LLC",
       "lessor": "OGI INC",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-005254",
       "recording_date": "2024-08-19",
       "royalty": null,
@@ -651606,7 +651595,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2583/I-2024-004862",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -651616,9 +651605,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "FLESHMAN AGENCY INC",
       "lessor": "DUSTIN DEAL LLC",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-004862",
       "recording_date": "2024-07-31",
       "royalty": null,
@@ -651630,7 +651617,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2583/I-2024-004862",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -651640,9 +651627,7 @@
       "legal_raw": "13-12N-23W-IM",
       "lessee": "FLESHMAN AGENCY INC",
       "lessor": "DUSTIN DEAL LLC",
-      "matched_tract_ids": [
-        "Min015"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-004862",
       "recording_date": "2024-07-31",
       "royalty": null,
@@ -660310,7 +660295,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2582/I-2024-004718",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -660320,9 +660305,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "ROARK, DWAYNE JOE TTEE; ROARK, JUHRETTA ANNE",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-004718",
       "recording_date": "2024-07-25",
       "royalty": null,
@@ -660334,7 +660317,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2582/I-2024-004718",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -660344,9 +660327,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "ROARK, DWAYNE JOE TTEE; ROARK, JUHRETTA ANNE",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-004718",
       "recording_date": "2024-07-25",
       "royalty": null,
@@ -665330,7 +665311,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2581/I-2024-004615",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -665340,9 +665321,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "ANEVAY RESOURCES LLC",
       "lessor": "BENNETT, LOREN TTEE; MANN-BENNETT FAMILY TRUST",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-004615",
       "recording_date": "2024-07-22",
       "royalty": null,
@@ -665354,7 +665333,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2581/I-2024-004615",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -665364,9 +665343,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "ANEVAY RESOURCES LLC",
       "lessor": "BENNETT, LOREN TTEE; MANN-BENNETT FAMILY TRUST",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-004615",
       "recording_date": "2024-07-22",
       "royalty": null,
@@ -665510,7 +665487,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2581/I-2024-004611",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -665520,9 +665497,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "ANEVAY RESOURCES LLC",
       "lessor": "A/K/A MOSER, LORI DAWN; PARIS, LORI DAWN",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-004611",
       "recording_date": "2024-07-22",
       "royalty": null,
@@ -665534,7 +665509,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2581/I-2024-004611",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -665544,9 +665519,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "ANEVAY RESOURCES LLC",
       "lessor": "A/K/A MOSER, LORI DAWN; PARIS, LORI DAWN",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-004611",
       "recording_date": "2024-07-22",
       "royalty": null,
@@ -678762,7 +678735,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2578/I-2024-004124",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -678772,9 +678745,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "ANEVAY RESOURCES",
       "lessor": "HALL, DON",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-004124",
       "recording_date": "2024-06-28",
       "royalty": null,
@@ -678786,7 +678757,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2578/I-2024-004124",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -678796,9 +678767,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "ANEVAY RESOURCES",
       "lessor": "HALL, DON",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-004124",
       "recording_date": "2024-06-28",
       "royalty": null,
@@ -678810,7 +678779,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2578/I-2024-004123",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -678820,9 +678789,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "ANEVAY RESOURCES",
       "lessor": "MOSER, CHARLES; MOSER, DARA",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-004123",
       "recording_date": "2024-06-28",
       "royalty": null,
@@ -678834,7 +678801,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2578/I-2024-004123",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -678844,9 +678811,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "ANEVAY RESOURCES",
       "lessor": "MOSER, CHARLES; MOSER, DARA",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-004123",
       "recording_date": "2024-06-28",
       "royalty": null,
@@ -698820,7 +698785,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2072/I-2024-004384",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -698830,9 +698795,7 @@
       "legal_raw": "30-14N-19W-IM",
       "lessee": "DEVON ENERGY PRODUCTION COMPANY LP",
       "lessor": "PROVIDENCE MINERALS LLC; PROVIDENCE MINERALS LTD",
-      "matched_tract_ids": [
-        "OR008"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2024-004384",
       "recording_date": "2024-06-07",
       "royalty": null,
@@ -698844,7 +698807,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2072/I-2024-004384",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -698854,9 +698817,7 @@
       "legal_raw": "30-14N-19W-IM",
       "lessee": "DEVON ENERGY PRODUCTION COMPANY LP",
       "lessor": "PROVIDENCE MINERALS LLC; PROVIDENCE MINERALS LTD",
-      "matched_tract_ids": [
-        "OR008"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2024-004384",
       "recording_date": "2024-06-07",
       "royalty": null,
@@ -713422,7 +713383,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2571/I-2024-003105",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -713432,9 +713393,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "ANEVAY RESOURCES, LLC",
       "lessor": "VOWELL, ROBERTA A.",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-003105",
       "recording_date": "2024-05-20",
       "royalty": null,
@@ -713446,7 +713405,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2571/I-2024-003105",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -713456,9 +713415,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "ANEVAY RESOURCES, LLC",
       "lessor": "VOWELL, ROBERTA A.",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-003105",
       "recording_date": "2024-05-20",
       "royalty": null,
@@ -713470,7 +713427,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2571/I-2024-003104",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -713480,9 +713437,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "ANEVAY RESOURCES, LLC",
       "lessor": "DAVIS, KEVIN CLARK",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-003104",
       "recording_date": "2024-05-20",
       "royalty": null,
@@ -713494,7 +713449,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2571/I-2024-003104",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -713504,9 +713459,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "ANEVAY RESOURCES, LLC",
       "lessor": "DAVIS, KEVIN CLARK",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-003104",
       "recording_date": "2024-05-20",
       "royalty": null,
@@ -714268,7 +714221,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2070/I-2024-003940",
       "classification": "Oil and Gas Lease",
       "county": "Custer",
@@ -714278,9 +714231,7 @@
       "legal_raw": "26-15N-20W-IM",
       "lessee": "CLASSIC RESOURCES LLC",
       "lessor": "HUGHES, ANTONIA",
-      "matched_tract_ids": [
-        "OR006"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/custer/2024-003940",
       "recording_date": "2024-05-20",
       "royalty": null,
@@ -792668,7 +792619,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2559/I-2024-001015",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -792678,9 +792629,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "JONAUST HOLDINGS, LP",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-001015",
       "recording_date": "2024-03-01",
       "royalty": null,
@@ -792692,7 +792641,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2559/I-2024-001015",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -792702,9 +792651,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "JONAUST HOLDINGS, LP",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-001015",
       "recording_date": "2024-03-01",
       "royalty": null,
@@ -792716,7 +792663,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2559/I-2024-001014",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -792726,9 +792673,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "WRIGHT SPROWLS, LLC",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-001014",
       "recording_date": "2024-03-01",
       "royalty": null,
@@ -792740,7 +792685,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2559/I-2024-001014",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -792750,9 +792695,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "MEWBOURNE OIL COMPANY",
       "lessor": "WRIGHT SPROWLS, LLC",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-001014",
       "recording_date": "2024-03-01",
       "royalty": null,
@@ -804634,7 +804577,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2557/I-2024-000703",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -804644,9 +804587,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "WINDING RIVER ENERGY",
       "lessor": "F.K.A MOORE, SUSAN GAY; FREY, , SUSAN GAY",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-000703",
       "recording_date": "2024-02-22",
       "royalty": null,
@@ -804658,7 +804599,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "2557/I-2024-000703",
       "classification": "Oil and Gas Lease",
       "county": "Roger Mills",
@@ -804668,9 +804609,7 @@
       "legal_raw": "14-13N-23W-IM",
       "lessee": "WINDING RIVER ENERGY",
       "lessor": "F.K.A MOORE, SUSAN GAY; FREY, , SUSAN GAY",
-      "matched_tract_ids": [
-        "OR025"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://okcountyrecords.com/detail/roger+mills/2024-000703",
       "recording_date": "2024-02-22",
       "royalty": null,
@@ -829398,7 +829337,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3286/2024-139",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -829408,9 +829347,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SUPERIOR TITLE SERVICES II LLC",
       "lessor": "SHANNON GAIL NEWLIN AKA SHANNON GAIL GRAU FORMERLY SHANNON GAIL WEST A SINGLE WOMAN",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/20240000139.pdf",
       "recording_date": "2024-01-08",
       "royalty": null,
@@ -857624,7 +857561,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3281/2023-6682",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -857634,9 +857571,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "CLASSIC RESOURCES LLC",
       "lessor": "JIMMY D SPILLER AND AGNES P SPILLER AKA AGNES SPILLER HUSBAND AND WIFE",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/202300006682.pdf",
       "recording_date": "2023-11-07",
       "royalty": null,
@@ -857648,7 +857583,7 @@
     },
     {
       "acres": 40.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3281/2023-6682",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -857658,9 +857593,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "CLASSIC RESOURCES LLC",
       "lessor": "JIMMY D SPILLER AND AGNES P SPILLER AKA AGNES SPILLER HUSBAND AND WIFE",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/202300006682.pdf",
       "recording_date": "2023-11-07",
       "royalty": null,
@@ -857694,7 +857627,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3281/2023-6680",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -857704,9 +857637,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "CLASSIC RESOURCES LLC",
       "lessor": "JAMES ELLISON SPILLER AKA JAMES E SPILLER AND RACQUEL M SPILLER HUSBAND AND WIFE",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/202300006680.pdf",
       "recording_date": "2023-11-07",
       "royalty": null,
@@ -873092,7 +873023,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3277/2023-5736",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -873102,9 +873033,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SUPERIOR TITLE SERVICES II LLC",
       "lessor": "ANGIE L MATTHEWS REVOCABLE TRUST DATED 04/09/2015 A REVOCABLE TRUST",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/202300005736.pdf",
       "recording_date": "2023-10-10",
       "royalty": null,
@@ -873116,7 +873045,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3277/2023-5735",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -873126,9 +873055,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SUPERIOR TITLE SERVICES II LLC",
       "lessor": "THE RICK OPITZ TRUST UTA 5/13/2016",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/202300005735.pdf",
       "recording_date": "2023-10-10",
       "royalty": null,
@@ -873140,7 +873067,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3277/2023-5735",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -873150,9 +873077,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SUPERIOR TITLE SERVICES II LLC",
       "lessor": "THE RICK OPITZ TRUST UTA 5/13/2016",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/202300005735.pdf",
       "recording_date": "2023-10-10",
       "royalty": null,
@@ -873164,7 +873089,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3277/2023-5734",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -873174,9 +873099,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SUPERIOR TITLE SERVICES II LLC",
       "lessor": "DEBORAH MOSS WILSON A WIDOW",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/202300005734.pdf",
       "recording_date": "2023-10-10",
       "royalty": null,
@@ -873188,7 +873111,7 @@
     },
     {
       "acres": 160.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3277/2023-5733",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -873198,9 +873121,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SUPERIOR TITLE SERVICES II LLC",
       "lessor": "DANA MOSS HILL A MARRIED PERSON DEALING IN HER SOLE AND SEPARATE PROPERTY",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/202300005733.pdf",
       "recording_date": "2023-10-10",
       "royalty": null,
@@ -889162,7 +889083,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3275/2023-5206",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -889172,9 +889093,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SUPERIOR TITLE SERVICES II LLC",
       "lessor": "LORI K FICKLIN A SINGLE WOMAN",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2023-5206_2023.pdf",
       "recording_date": "2023-09-15",
       "royalty": null,
@@ -889186,7 +889105,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3275/2023-5205",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -889196,9 +889115,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SUPERIOR TITLE SERVICES II LLC",
       "lessor": "MARY C POINTER A MARRIED PERSON DEALING IN HIS SOLE AND SEPARATE PROPERTY",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2023-5205_2023.pdf",
       "recording_date": "2023-09-15",
       "royalty": null,
@@ -889210,7 +889127,7 @@
     },
     {
       "acres": 80.0,
-      "affects_owned_tracts": true,
+      "affects_owned_tracts": false,
       "book_page": "3275/2023-5204",
       "classification": "Oil and Gas Lease",
       "county": "Caddo",
@@ -889220,9 +889137,7 @@
       "legal_raw": "25-11N-11W-IM",
       "lessee": "SUPERIOR TITLE SERVICES II LLC",
       "lessor": "MARTHA A FICKLIN A MARRIED PERSON DEALING IN HIS SOLE AND SEPARATE PROPERTY",
-      "matched_tract_ids": [
-        "Min002"
-      ],
+      "matched_tract_ids": [],
       "oseberg_url": "https://data.oseberg.io/service/attachment/ok-lease/lease/file/ok_caddo_2023-5204_2023.pdf",
       "recording_date": "2023-09-15",
       "royalty": null,

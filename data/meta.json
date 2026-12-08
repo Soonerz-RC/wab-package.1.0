@@ -1,76 +1,52 @@
 {
   "counts": {
     "completions": 265,
-    "leases": 585,
+    "leases": 520,
     "permits": 513,
     "production_records": 6770,
     "regulatory_actions": 9197,
-    "tracts_mineral": 35,
-    "tracts_orri": 52,
+    "tracts_mineral": 37,
+    "tracts_orri": 42,
     "wells": 444
   },
-  "generated_at": "2026-05-23T15:41:23Z",
+  "generated_at": "2026-12-08T13:41:08Z",
   "id_registry": {
-    "minerals_assigned": 35,
-    "minerals_retired": 0,
+    "minerals_assigned": 37,
+    "minerals_retired": 3,
     "new_this_refresh": [],
-    "orri_assigned": 70,
-    "orri_retired": 0,
+    "orri_assigned": 60,
+    "orri_retired": 10,
     "retired_this_refresh": []
   },
-  "inventory_archived_as": "2026-05-23-inventory-2.xlsx",
+  "inventory_archived_as": "2026-12-08-inventory-2.xlsx",
   "inventory_file": "inventory-current.xlsx",
   "matching_report": {
     "aggregate_cells_skipped": [
       {
-        "cell": "K46",
-        "interpretation": "ORRI section column-K aggregate calculation",
-        "sheet": "Inventory 4 Sale",
-        "value": 58.66067000000001
-      },
-      {
-        "cell": "K47",
+        "cell": "K54",
         "interpretation": "ORRI section column-K aggregate calculation",
         "sheet": "Inventory 4 Sale",
         "value": 1500
       },
       {
-        "cell": "K48",
-        "interpretation": "ORRI section column-K aggregate calculation",
-        "sheet": "Inventory 4 Sale",
-        "value": 87991.00500000002
-      },
-      {
-        "cell": "K91",
-        "interpretation": "ORRI section column-K aggregate calculation",
-        "sheet": "Inventory 4 Sale",
-        "value": 24.078276920319993
-      },
-      {
-        "cell": "K92",
+        "cell": "K99",
         "interpretation": "ORRI section column-K aggregate calculation",
         "sheet": "Inventory 4 Sale",
         "value": 3500
-      },
-      {
-        "cell": "K93",
-        "interpretation": "ORRI section column-K aggregate calculation",
-        "sheet": "Inventory 4 Sale",
-        "value": 84273.96922111997
       }
     ],
-    "completions_affecting_owned_tracts": 1,
+    "completions_affecting_owned_tracts": 0,
     "completions_dropped_out_of_scope": 92,
     "ingestion_errors": [],
-    "leases_affecting_owned_tracts": 585,
+    "leases_affecting_owned_tracts": 520,
     "leasing_dropped_out_of_scope": 2070,
     "leasing_market_count": 41633,
-    "permits_affecting_owned_tracts": 5,
+    "permits_affecting_owned_tracts": 0,
     "permits_dropped_out_of_scope": 112,
-    "permits_with_owned_tract": 5,
-    "production_affecting_owned_tracts": 64,
+    "permits_with_owned_tract": 0,
+    "production_affecting_owned_tracts": 42,
     "production_dropped_out_of_scope": 1488,
-    "regulatory_affecting_owned_tracts": 79,
+    "regulatory_affecting_owned_tracts": 20,
     "regulatory_dropped_out_of_scope": 2478,
     "wells_dropped_out_of_scope": 128,
     "wells_long_laterals_flagged": [
@@ -1552,8 +1528,8 @@
         "well_id": "3504523880"
       }
     ],
-    "wells_with_owned_tract": 6,
-    "wells_without_owned_tract": 438
+    "wells_with_owned_tract": 0,
+    "wells_without_owned_tract": 444
   },
   "oseberg_folder": "2026-05-22"
 }

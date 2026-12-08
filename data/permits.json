@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-05-23T15:41:17Z",
+  "generated_at": "2026-12-08T13:41:03Z",
   "permits": [
     {
       "approval_date": null,
@@ -2864,9 +2864,7 @@
       "effective_date": "2025-12-22",
       "lat": 35.666745,
       "lon": -99.305133,
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "operator": "DEVON ENERGY PRODUCTION COMPANY LP",
       "oseberg_url": null,
       "permit_date": "2025-12-22",
@@ -3972,9 +3970,7 @@
       "effective_date": "2025-09-11",
       "lat": 35.666747,
       "lon": -99.304931,
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "operator": "DEVON ENERGY PRODUCTION COMPANY LP",
       "oseberg_url": null,
       "permit_date": "2025-09-11",
@@ -4016,9 +4012,7 @@
       "effective_date": "2025-09-05",
       "lat": 35.666746,
       "lon": -99.305032,
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "operator": "DEVON ENERGY PRODUCTION COMPANY LP",
       "oseberg_url": null,
       "permit_date": "2025-09-05",
@@ -4102,9 +4096,7 @@
       "effective_date": "2025-08-29",
       "lat": 35.666749,
       "lon": -99.30483,
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "operator": "DEVON ENERGY PRODUCTION COMPANY LP",
       "oseberg_url": null,
       "permit_date": "2025-08-29",
@@ -9682,9 +9674,7 @@
       "effective_date": "2023-12-06",
       "lat": 35.666503,
       "lon": -99.288894,
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "operator": "DEVON ENERGY PRODUCTION COMPANY LP",
       "oseberg_url": null,
       "permit_date": "2024-01-09",

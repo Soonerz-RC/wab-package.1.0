@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-05-23T15:41:17Z",
+  "generated_at": "2026-12-08T13:41:03Z",
   "source": "oseberg-2026-05-22",
   "wells": [
     {
@@ -756,9 +756,7 @@
       "lat": 35.666749,
       "lateral_length_ft": 0,
       "lon": -99.30483,
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "operator": "DEVON ENERGY PRODUCTION COMPANY LP",
       "operator_history": [
         {
@@ -784,9 +782,7 @@
       "lat": 35.666747,
       "lateral_length_ft": 0,
       "lon": -99.304931,
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "operator": "DEVON ENERGY PRODUCTION COMPANY LP",
       "operator_history": [
         {
@@ -865,9 +861,7 @@
       "lat": 35.666746,
       "lateral_length_ft": 0,
       "lon": -99.305032,
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "operator": "DEVON ENERGY PRODUCTION COMPANY LP",
       "operator_history": [
         {
@@ -893,9 +887,7 @@
       "lat": 35.666747,
       "lateral_length_ft": 0,
       "lon": -99.304931,
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "operator": "DEVON ENERGY PRODUCTION COMPANY LP",
       "operator_history": [
         {
@@ -1155,9 +1147,7 @@
       "lat": 35.666745,
       "lateral_length_ft": 0,
       "lon": -99.305133,
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "operator": "DEVON ENERGY PRODUCTION COMPANY LP",
       "operator_history": [
         {
@@ -2237,9 +2227,7 @@
       "lat": 35.6666277991883,
       "lateral_length_ft": 10057,
       "lon": -99.288950220371,
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "operator": "DEVON ENERGY PRODUCTION COMPANY LP",
       "operator_history": [
         {

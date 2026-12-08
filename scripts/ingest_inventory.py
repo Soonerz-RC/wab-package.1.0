@@ -191,6 +191,17 @@ def _cell_hyperlink(cell) -> Optional[str]:
     return str(target) if target else None
 
 
+# Truthy values we accept in the inventory's REMOVED column. Blank/None = active.
+# The owner typically writes the word REMOVED (matching the header), but we're
+# forgiving so Y / YES / TRUE / 1 / X all work too.
+_TRUTHY_REMOVED = {"Y", "YES", "TRUE", "1", "REMOVED", "X"}
+
+def _is_removed_flag(value) -> bool:
+    if value is None:
+        return False
+    return str(value).strip().upper() in _TRUTHY_REMOVED
+
+
 def _row_is_all_blank(ws, r_idx: int, max_col: int) -> bool:
     """Tolerant blank-row check: True iff every cell in this row is None / empty string."""
     for c in range(1, max_col + 1):
@@ -239,6 +250,7 @@ def parse_mineral_section(ws, ingestion_errors: List[dict]) -> List[dict]:
     col_sales_per_nra = col("SALES PER NRA")
     col_sales_revenue = col("SALES REVENUE")
     col_sales_per_nma = col("SALES PER NMA")
+    col_removed = col("REMOVED", required=False)
 
     rows: List[dict] = []
     r_idx = header_row + 1
@@ -247,6 +259,12 @@ def parse_mineral_section(ws, ingestion_errors: List[dict]) -> List[dict]:
             break  # end of mineral section
         county_cell = ws.cell(row=r_idx, column=col_county)
         if county_cell.value is None:
+            r_idx += 1
+            continue
+        # Skip rows the owner has flagged as REMOVED (sold, retained, withdrawn,
+        # etc.). The previously-assigned tract ID will be retired by
+        # assign_mineral_ids() so it's frozen forever.
+        if col_removed and _is_removed_flag(ws.cell(row=r_idx, column=col_removed).value):
             r_idx += 1
             continue
         try:
@@ -332,6 +350,7 @@ def parse_orri_section(
     col_exp = header_map["EXP"]
     col_reg = header_map.get("REGULATORY")
     col_notes = header_map.get("NOTES")
+    col_removed = header_map.get("REMOVED")
 
     # Aggregate cells now in column K (1-indexed col 11). Any non-null cell
     # in this column inside the ORRI section is recorded as an aggregate cell
@@ -367,6 +386,12 @@ def parse_orri_section(
             )
 
         if not is_data_row:
+            r_idx += 1
+            continue
+
+        # Skip rows the owner has flagged as REMOVED. assign_orri_ids() will
+        # retire any previously-assigned OR id for this row.
+        if col_removed and _is_removed_flag(ws.cell(row=r_idx, column=col_removed).value):
             r_idx += 1
             continue
 

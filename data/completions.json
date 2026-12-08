@@ -3901,9 +3901,7 @@
       "lat": 35.666503,
       "lateral_length_ft": 10057,
       "lon": -99.288894,
-      "matched_tract_ids": [
-        "OR005"
-      ],
+      "matched_tract_ids": [],
       "operator": "DEVON ENERGY PRODUCTION COMPANY LP",
       "oseberg_url": "http://imaging.occeweb.com/imaging/OGWellRecords.aspx?api=03922628",
       "recompletion_date": null,
@@ -6363,6 +6361,6 @@
       "well_name": "DUNCAN"
     }
   ],
-  "generated_at": "2026-05-23T15:41:17Z",
+  "generated_at": "2026-12-08T13:41:03Z",
   "source": "oseberg-2026-05-22"
 }
