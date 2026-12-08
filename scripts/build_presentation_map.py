@@ -498,7 +498,14 @@ eyebrow.attemptResize(QgsLayoutSize(200, 5, QgsUnitTypes.LayoutMillimeters))
 layout.addItem(eyebrow)
 
 title = QgsLayoutItemLabel(layout)
-title.setText("Four Western Anadarko counties — 87 tracts on 43 sections")
+# Pull live tract + section counts from the current tracts.json / owned_tracts.geojson
+# so the headline doesn't drift when the inventory refreshes.
+import json as _json
+_tracts_doc = _json.loads((REPO / "data" / "tracts.json").read_text())
+_tracts = _tracts_doc.get("tracts", [])
+_tract_count = len(_tracts)
+_section_count = len({t["str"] for t in _tracts if t.get("str")})
+title.setText(f"Four Western Anadarko counties — {_tract_count} tracts on {_section_count} sections")
 tf = QFont("Helvetica", 18)
 tf.setBold(True)
 title.setFont(tf)

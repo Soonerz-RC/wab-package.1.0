@@ -258,9 +258,17 @@ def main() -> int:
     )
     ty += 44
 
+    # Pull live counts from tracts.json so this doesn't drift when the
+    # inventory refreshes. 4 counties is a stable business fact — the owned
+    # footprint is constrained to Caddo/Custer/Roger Mills/Washita.
+    import json as _json
+    _doc = _json.loads((REPO_ROOT / "data" / "tracts.json").read_text())
+    _t = _doc.get("tracts", [])
+    _tract_n = len(_t)
+    _section_n = len({x["str"] for x in _t if x.get("str")})
     draw.text(
         (tx, ty),
-        "87 TRACTS  ·  43 SECTIONS  ·  4 COUNTIES",
+        f"{_tract_n} TRACTS  ·  {_section_n} SECTIONS  ·  4 COUNTIES",
         font=f_stat,
         fill=COLOR_MAROON,
     )
