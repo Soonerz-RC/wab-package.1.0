@@ -2991,12 +2991,17 @@
       // the site's restrained palette. Esri imagery is included for the
       // buyer who wants to look at actual pads/pipelines, and OSM is
       // there for road context if needed.
+      // Esri World Light Gray Canvas — free, unauthenticated, cadastral-light
+      // backdrop. Switched from CARTO Positron in Dec 2026 when CARTO started
+      // requiring API keys on its public tile CDN. Esri's canvas has the same
+      // McKinsey-publication aesthetic (light gray, minimal labels) and needs
+      // no key rotation. Same variable name kept so the layer-control labels
+      // and references downstream don't need to change.
       const cartoLight = window.L.tileLayer(
-        "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+        "https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
         {
-          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
-          subdomains: "abcd",
-          maxZoom: 19,
+          attribution: 'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, FAO, NOAA, USGS',
+          maxZoom: 16,
         }
       );
       const esriImagery = window.L.tileLayer(

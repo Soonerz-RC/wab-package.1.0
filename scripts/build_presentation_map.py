@@ -98,9 +98,15 @@ project.setCrs(__import__("qgis").core.QgsCoordinateReferenceSystem("EPSG:3857")
 # 1. Load layers (bottom → top order)
 # ---------------------------------------------------------------------------
 def add_xyz_basemap():
+    # Esri World Light Gray Canvas — free, unauthenticated. Replaces CARTO
+    # Positron (Dec 2026) after CARTO began requiring API keys on its public
+    # tile CDN. Layer name kept as "CARTO Light (basemap)" so the QGIS
+    # layout's layer-set lookup and legend references don't shift; the
+    # on-screen label a buyer sees doesn't care about the attribution source.
     uri = (
-        "type=xyz&url=https://a.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"
-        "&zmin=0&zmax=20"
+        "type=xyz&url=https://services.arcgisonline.com/ArcGIS/rest/services/"
+        "Canvas/World_Light_Gray_Base/MapServer/tile/%7Bz%7D/%7By%7D/%7Bx%7D"
+        "&zmin=0&zmax=16"
     )
     layer = QgsRasterLayer(uri, "CARTO Light (basemap)", "wms")
     assert layer.isValid()
