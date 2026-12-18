@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "henry_hub": {
-    "change_pct": -0.069797,
-    "change_usd": -0.272,
-    "close_usd_mmbtu": 3.625
+    "change_pct": -0.003604,
+    "change_usd": -0.013,
+    "close_usd_mmbtu": 3.594
   },
   "source": "Yahoo Finance (NYMEX front-month: CL=F + NG=F)",
   "updated_by": "scripts/update_prices.py --fetch (yahoo)",
   "wti": {
-    "change_pct": 0.030763,
-    "change_usd": 2.41,
-    "close_usd": 80.75
+    "change_pct": -0.004294,
+    "change_usd": -0.35,
+    "close_usd": 81.16
   }
 }
