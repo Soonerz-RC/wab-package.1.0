@@ -1,9 +1,9 @@
 {
   "as_of": "2026-12-24",
   "henry_hub": {
-    "change_pct": -0.117979,
-    "change_usd": -0.418,
-    "close_usd_mmbtu": 3.125
+    "change_pct": -0.027942,
+    "change_usd": -0.099,
+    "close_usd_mmbtu": 3.444
   },
   "source": "Yahoo Finance (NYMEX front-month: CL=F + NG=F)",
   "updated_by": "scripts/update_prices.py --fetch (yahoo)",
